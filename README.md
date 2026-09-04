@@ -18,7 +18,7 @@ We'll walk through a full data science problem in this lab. Specifically, we'll 
 
 
 ## Submission
-Lab submissions should be made via Canvas. Your submission will be in the form of a link to your Github Enterprise fork of this repository.
+Lab submissions should be made via Canvas. Your submission will be in the form of a link to your Github fork of this repository.
 
 
 ## Important note
